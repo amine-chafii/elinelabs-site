@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eline Labs – security</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">Eline Labs</a>
+<nav><a href="yaminly/index.html">Yaminly</a><a href="support.html">Support</a><a href="security.html">Security</a></nav></header>
+<main>
+<h1>Security policy</h1>
+<h2>Reporting a vulnerability</h2>
+<p>Please report security issues privately to <strong><a href="mailto:security@elinelabs.com">security@elinelabs.com</a></strong>. Do not open a public issue.</p>
+<p>We acknowledge reports within 2 business days. We fix vulnerabilities within the timeframes of Atlassian&#39;s <a href="https://developer.atlassian.com/platform/marketplace/security-bugfix-policy/">Security Bug Fix Policy for Marketplace Apps</a>.</p>
+<h2>Design</h2>
+<ul>
+<li>Forge app with no backend function, no API scopes and no external network access (&quot;Runs on Atlassian&quot;).</li>
+<li>Content is rendered in the browser through React (escaped text). No raw HTML injection.</li>
+<li>Links are restricted to <code>http</code>, <code>https</code>, <code>mailto</code>, <code>tel</code> and site-relative URLs.</li>
+<li>No inline scripts or styles: the default Forge Content Security Policy applies.</li>
+<li>Dependencies are audited with <code>npm audit</code> before each release.</li>
+</ul>
+
+</main>
+<footer>© 2026 Eline Labs · <a href="yaminly/privacy.html">Privacy</a> · <a href="yaminly/terms.html">Terms</a> · support@elinelabs.com</footer>
+</body>
+</html>

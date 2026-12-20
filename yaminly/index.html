@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yaminly RTL for Confluence – user guide</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="brand" href="../index.html">Eline Labs</a>
+<nav><a href="../yaminly/index.html">Yaminly</a><a href="../support.html">Support</a><a href="../security.html">Security</a></nav></header>
+<main>
+<h1>Yaminly RTL for Confluence: user guide</h1>
+<p>Yaminly RTL displays Hebrew, Arabic, Persian and other right-to-left content correctly in Confluence Cloud pages.</p>
+<h2>Install (site admin)</h2>
+<ol>
+<li>In Confluence, go to <strong>Apps → Explore more apps</strong>, then search for &quot;Yaminly RTL&quot;.</li>
+<li>Click <strong>Get app</strong> and confirm. The app requests no extra permissions.</li>
+<li>Sites with 10 users or fewer use it for free. Larger sites subscribe through Atlassian, from <strong>Admin Hub → Apps</strong>.</li>
+</ol>
+<h2>Write right-to-left content</h2>
+<ol>
+<li>Edit a page and type <code>/RTL</code>. Choose <strong>RTL block</strong>.</li>
+<li>Type or paste your text inside the block, with the normal editor. Lists, tables, tasks, panels, mentions, dates, status lozenges and attached images all work.</li>
+<li>Publish. Readers see the block from right to left.</li>
+</ol>
+<p>Each paragraph picks its own direction. A paragraph that is entirely in English stays left-to-right, and code blocks always stay left-to-right.</p>
+<p><strong>RTL text (inline)</strong> puts a short right-to-left passage inside a line. This variant is experimental.</p>
+<h2>What is not supported inside a block</h2>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>What readers see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Confluence macros (table of contents, Jira issues, …)</td>
+<td>A short message instead of the macro</td>
+<td>Place the macro outside the block</td>
+</tr>
+<tr>
+<td>Expand</td>
+<td>Confluence keeps it outside the block, or shows a message</td>
+<td>Place it outside the block</td>
+</tr>
+<tr>
+<td>Images from an external URL</td>
+<td>&quot;Preview unavailable&quot;</td>
+<td>Attach the image to the page instead</td>
+</tr>
+</tbody></table>
+<h2>Dark mode and export</h2>
+<p>The block follows the Confluence theme, light or dark. PDF export includes the block content.</p>
+<h2>Privacy</h2>
+<p>The app has no servers. It stores nothing and sends nothing: content is read in your browser and displayed there. It runs on Atlassian&#39;s Forge platform (&quot;Runs on Atlassian&quot;).</p>
+<h2>FAQ</h2>
+<p><strong>The block shows &quot;needs an active subscription&quot;.</strong> Your site has more than 10 users and no active subscription. A site admin can subscribe in Admin Hub, under Apps.</p>
+<p><strong>Editing looks left-to-right.</strong> That&#39;s expected: the Confluence editor shows the content in its usual direction. The right-to-left layout appears once the page is published.</p>
+<p><strong>Support.</strong> Write to <a href="mailto:support@elinelabs.com">support@elinelabs.com</a>. We answer within 2 business days.</p>
+
+</main>
+<footer>© 2026 Eline Labs · <a href="../yaminly/privacy.html">Privacy</a> · <a href="../yaminly/terms.html">Terms</a> · support@elinelabs.com</footer>
+</body>
+</html>
