@@ -4,23 +4,78 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eline Labs</title>
+<meta name="description" content="Eline Labs builds focused apps for Atlassian Cloud that run on Atlassian Forge and keep your content in your site. First app: Yaminly RTL for Confluence.">
+<link rel="icon" href="assets/el-128.png">
+<link rel="preload" href="assets/jakarta-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="index.html">Eline Labs</a>
-<nav><a href="yaminly/index.html">Yaminly</a><a href="support.html">Support</a><a href="security.html">Security</a></nav></header>
-<main>
-<h1>Eline Labs</h1>
-<p>We build small, focused apps for Atlassian Cloud. They run on Atlassian Forge and are eligible for <strong>Runs on Atlassian</strong>: your data stays in your Atlassian site.</p>
-<h2>Apps</h2>
-<ul>
-<li><strong><a href="yaminly/index.html">Yaminly RTL for Confluence</a></strong>: Hebrew, Arabic and Persian content that reads right-to-left, with lists, tables, tasks and images. <a href="yaminly/index.html">User guide</a> · <a href="yaminly/privacy.html">Privacy</a> · <a href="yaminly/terms.html">Terms</a></li>
-</ul>
-<p>More apps are coming in 2027.</p>
-<h2>Contact</h2>
-<p>Support: <a href="mailto:support@elinelabs.com">support@elinelabs.com</a> · Security: <a href="mailto:security@elinelabs.com">security@elinelabs.com</a></p>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/el-128.png" alt="">Eline Labs</a>
+<nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="yaminly/index.html">Yaminly</a><a href="support.html">Support</a><a href="security.html">Security</a></nav>
+</div></header>
 
+<main>
+<section class="band hero"><div class="wrap">
+<div class="copy">
+<h1>Apps for Atlassian Cloud that keep your content <span>in your site</span></h1>
+<p class="lead">Eline Labs builds small, focused apps for Confluence and Jira. Each one runs on Atlassian Forge with no servers of ours: nothing you write leaves Atlassian.</p>
+<div class="btns"><a class="btn" href="yaminly/index.html">Discover Yaminly RTL</a><a class="btn ghost" href="#contact">Contact us</a></div>
+<div class="chips" aria-label="Languages supported by Yaminly"><span lang="he">עברית</span><span lang="ar">العربية</span><span lang="fa">فارسی</span></div>
+</div>
+<div class="shot" aria-hidden="true">
+<div class="bar"><i></i><i></i><i></i><span>your-site.atlassian.net / Confluence</span></div>
+<img src="assets/page-1.webp" width="800" height="650" alt="">
+</div>
+</div></section>
+
+<section class="band" id="apps"><div class="wrap product">
+<div>
+<span class="status">New · Marketplace listing in review</span>
+<div class="app-head"><img src="assets/yaminly-logo-144.png" width="64" height="64" alt=""><div><small>For Confluence Cloud</small><h2>Yaminly RTL</h2></div></div>
+<p>Write Hebrew, Arabic and Persian in Confluence and publish pages that read right-to-left, with lists, tables, tasks and images in the right place.</p>
+<ul class="ticks">
+<li>Insert an RTL block with <strong>/RTL</strong> and keep using the normal editor.</li>
+<li>Each paragraph picks its own direction: English lines and code stay left-to-right.</li>
+<li>Free for sites with up to 10 users.</li>
+</ul>
+<div class="btns" style="margin-top:0"><a class="btn solid" href="yaminly/index.html">Read the user guide</a></div>
+<p class="links" style="margin-top:18px"><a href="yaminly/privacy.html">Privacy</a><a href="yaminly/terms.html">Terms</a><a href="support.html">Support</a></p>
+</div>
+<div class="shot" style="border-radius:14px">
+<div class="bar"><i></i><i></i><i></i><span>Onboarding guide (Persian)</span></div>
+<img src="assets/page-3.webp" width="800" height="650" alt="A Confluence page in English with a Persian section that reads right-to-left: a heading, a numbered list, a panel and a table.">
+</div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>One page, three scripts</h2>
+<p style="color:var(--muted);max-width:40em">Real pages from our test site, published with Yaminly RTL.</p>
+<div class="gallery">
+<figure><img src="assets/page-1.webp" width="800" height="650" loading="lazy" alt="Hebrew product specification with a bullet list, a panel, tasks and a table, all aligned to the right."><figcaption><b>Hebrew</b>A product spec with lists, a panel, tasks and a table.</figcaption></figure>
+<figure><img src="assets/page-2.webp" width="800" height="650" loading="lazy" alt="Arabic meeting minutes with a numbered list of decisions, a green panel and a task list."><figcaption><b>Arabic</b>Meeting minutes with numbered decisions and tasks.</figcaption></figure>
+<figure><img src="assets/page-3.webp" width="800" height="650" loading="lazy" alt="English page containing a Persian section and a short Hebrew phrase inside an English sentence."><figcaption><b>Persian</b>An English page with an RTL section and an inline phrase.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>How we build</h2>
+<div class="pillars">
+<div><div class="big">0</div><h3>servers of our own</h3><p>Our apps run on Atlassian Forge and are eligible for Runs on Atlassian. No backend, no external calls, no data stored outside your site.</p></div>
+<div><div class="big">1</div><h3>job, done well</h3><p>Each app solves one problem that Atlassian's products leave open, with a clear guide and honest limits.</p></div>
+<div><div class="big">2</div><h3>business days to answer</h3><p>Support by email from Paris, Monday to Friday. A person reads every message and replies within two business days.</p></div>
+</div>
+</div></section>
+
+<section class="band cta" id="contact"><div class="wrap">
+<div><h2>Questions or feedback?</h2><p>Write to us. For security reports, use <a href="mailto:security@elinelabs.com" style="color:#fff">security@elinelabs.com</a>.</p></div>
+<a class="mail" href="mailto:contact@elinelabs.com">contact@elinelabs.com</a>
+</div></section>
 </main>
-<footer>© 2026 Eline Labs · <a href="yaminly/privacy.html">Privacy</a> · <a href="yaminly/terms.html">Terms</a> · support@elinelabs.com</footer>
+
+<footer><div class="wrap">
+<span>© 2026 Eline Labs · Clamart, France</span>
+<span><a href="yaminly/index.html">Yaminly</a><a href="support.html">Support</a><a href="security.html">Security</a><a href="yaminly/privacy.html">Privacy</a><a href="yaminly/terms.html">Terms</a></span>
+</div></footer>
 </body>
 </html>

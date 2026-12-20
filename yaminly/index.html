@@ -4,14 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yaminly RTL for Confluence – user guide</title>
+<link rel="icon" href="../assets/el-128.png">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<header><a class="brand" href="../index.html">Eline Labs</a>
-<nav><a href="../yaminly/index.html">Yaminly</a><a href="../support.html">Support</a><a href="../security.html">Security</a></nav></header>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../assets/el-128.png" alt="">Eline Labs</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../yaminly/index.html" aria-current="page">Yaminly</a><a href="../support.html">Support</a><a href="../security.html">Security</a></nav>
+</div></header>
 <main>
-<h1>Yaminly RTL for Confluence: user guide</h1>
+<section class="band pagehead"><div class="narrow"><h1>Yaminly RTL for Confluence: user guide</h1>
+<p>Right-to-left content for Confluence Cloud: Hebrew, Arabic, Persian.</p></div></section>
+<section class="band"><div class="narrow prose">
 <p>Yaminly RTL displays Hebrew, Arabic, Persian and other right-to-left content correctly in Confluence Cloud pages.</p>
+<div class="shot" style="border-radius:14px;margin:8px 0 28px"><div class="bar"><i></i><i></i><i></i><span>Meeting minutes (Arabic)</span></div><img src="../assets/page-2.webp" width="800" height="650" alt="Arabic meeting minutes in Confluence, read right-to-left, with a numbered list, a panel and tasks."></div>
 <h2>Install (site admin)</h2>
 <ol>
 <li>In Confluence, go to <strong>Apps → Explore more apps</strong>, then search for &quot;Yaminly RTL&quot;.</li>
@@ -27,7 +33,7 @@
 <p>Each paragraph picks its own direction. A paragraph that is entirely in English stays left-to-right, and code blocks always stay left-to-right.</p>
 <p><strong>RTL text (inline)</strong> puts a short right-to-left passage inside a line. This variant is experimental.</p>
 <h2>What is not supported inside a block</h2>
-<table>
+<div class="tbl"><table>
 <thead>
 <tr>
 <th>Element</th>
@@ -50,7 +56,7 @@
 <td>&quot;Preview unavailable&quot;</td>
 <td>Attach the image to the page instead</td>
 </tr>
-</tbody></table>
+</tbody></table></div>
 <h2>Dark mode and export</h2>
 <p>The block follows the Confluence theme, light or dark. PDF export includes the block content.</p>
 <h2>Privacy</h2>
@@ -60,7 +66,11 @@
 <p><strong>Editing looks left-to-right.</strong> That&#39;s expected: the Confluence editor shows the content in its usual direction. The right-to-left layout appears once the page is published.</p>
 <p><strong>Support.</strong> Write to <a href="mailto:support@elinelabs.com">support@elinelabs.com</a>. We answer within 2 business days.</p>
 
+</div></section>
 </main>
-<footer>© 2026 Eline Labs · <a href="../yaminly/privacy.html">Privacy</a> · <a href="../yaminly/terms.html">Terms</a> · support@elinelabs.com</footer>
+<footer><div class="wrap">
+<span>© 2026 Eline Labs · Clamart, France</span>
+<span><a href="../yaminly/index.html">Yaminly</a><a href="../support.html">Support</a><a href="../security.html">Security</a><a href="../yaminly/privacy.html">Privacy</a><a href="../yaminly/terms.html">Terms</a></span>
+</div></footer>
 </body>
 </html>
