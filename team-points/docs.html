@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team Points for Jira – user guide</title>
+<link rel="icon" href="../assets/el-128.png">
+<link rel="stylesheet" href="../style.css?v=2">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../assets/el-128.png" alt="">Eline Labs</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../yaminly/index.html">Yaminly</a><a href="../support.html">Support</a><a href="../security.html">Security</a></nav>
+</div></header>
+<main>
+<section class="band pagehead"><div class="narrow"><h1>Team Points for Jira: user guide</h1>
+<p>Points, badges and leaderboards for Jira Cloud teams.</p></div></section>
+<section class="band"><div class="narrow prose">
+<p>The app keeps all its data in Atlassian's Forge storage ("Runs on Atlassian"): nothing is sent to any other server.</p>
+<h2>For everyone</h2>
+<ul>
+<li><strong>Where to find it:</strong> <em>Apps → Team Points</em> in Jira. You see the leaderboard, your level, your badges and your recent points.</li>
+<li><strong>How you earn points</strong> (default rules, an admin can change them):<ul>
+<li>a work item assigned to you moves to a <em>Done</em> status (plus points per story point);</li>
+<li>you create a work item, or add a comment (with a daily limit);</li>
+<li>a Jira Service Management request meets its SLA, or gets a top customer rating (this last rule is off by default);</li>
+<li>a teammate sends you kudos, from the app page or from the work item panel.</li>
+</ul>
+</li>
+<li><strong>Each action counts once.</strong> Reopening and closing the same work item again does not give points twice.</li>
+<li><strong>Privacy:</strong> in your profile, turn on <em>Hide me from leaderboards</em>. Others then no longer see your name or rank. Your admin may also have chosen a mode where only project totals, or only your own score, are shown.</li>
+</ul>
+<h2>For Jira admins</h2>
+<p>Open <em>Jira settings → Apps → Team Points settings</em>. Only Jira administrators can open this page.</p>
+<ul>
+<li><strong>Projects:</strong> choose the projects that earn points, or leave the list empty for all projects.</li>
+<li><strong>Rules:</strong> turn each rule on or off, set its points and daily limit, and optionally add a JQL condition (for example <code>issuetype = Bug</code>). The JQL is checked by Jira when you save: if it is not valid, nothing is saved and the error is shown under the rule.</li>
+<li><strong>Leaderboard:</strong> full, top N, projects only, or everyone sees only their own score.</li>
+<li>New rules apply to work done after you save. Points already given are not recalculated.</li>
+<li>A settings change can take up to one minute to apply to new events.</li>
+</ul>
+<h2>Troubleshooting</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>Why</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No points after moving a work item to Done</td>
+<td>The project is not in the tracked list, the item has no assignee, the rule's JQL does not match, or the status is not in the <em>Done</em> category</td>
+<td>Check the settings page; in the workflow, check that the target status is in the green <em>Done</em> category</td>
+</tr>
+<tr>
+<td>No story points counted</td>
+<td>The site's story points field has a different name</td>
+<td>The app looks for fields named "Story points" or "Story point estimate" (number type)</td>
+</tr>
+<tr>
+<td>No SLA points</td>
+<td>The work item is not a JSM request, or the SLA was breached</td>
+<td>Nothing to do: only met SLAs give points</td>
+</tr>
+<tr>
+<td>"Last technical error" on the settings page</td>
+<td>A Jira call failed while handling an event or a daily job</td>
+<td>Points may be missing for that event. If the message keeps coming back, contact support with the date and the message shown</td>
+</tr>
+<tr>
+<td>The app says the license is inactive</td>
+<td>The site's subscription ended</td>
+<td>Renew the app in <em>Manage apps</em></td>
+</tr>
+<tr>
+<td>Someone left the company</td>
+<td>Atlassian tells the app when an account is closed</td>
+<td>Their data is erased by the weekly privacy job; nothing to do</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Limits</h2>
+<ul>
+<li>Points are given within a few seconds of the event, not instantly.</li>
+<li>Week and month leaderboards are kept for about 6 and 12 months; the all-time leaderboard is kept while the app is installed.</li>
+<li>The customer rating rule uses an experimental Jira Service Management API, which is why it is off by default.</li>
+</ul>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 Eline Labs · Clamart, France</span>
+<span><a href="docs.html">Team Points guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="../support.html">Support</a></span>
+</div></footer>
+</body>
+</html>
