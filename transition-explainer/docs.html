@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transition Explainer – user guide</title>
+<link rel="icon" href="../assets/el-128.png">
+<link rel="stylesheet" href="../style.css?v=2">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html"><img src="../assets/el-128.png" alt="">Eline Labs</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../yaminly/index.html">Yaminly</a><a href="../support.html">Support</a><a href="../security.html">Security</a></nav>
+</div></header>
+<main>
+<section class="band pagehead"><div class="narrow"><h1>Transition Explainer for Jira: user guide</h1>
+<p>See why a work item cannot move, and what to do about it.</p></div></section>
+<section class="band"><div class="narrow prose">
+<h2>Use it</h2>
+<ol>
+<li>Open a work item in Jira.</li>
+<li>In the right-hand column, open <strong>Why can't I move this?</strong></li>
+<li>Each status you cannot reach yet is listed with its reason.</li>
+</ol>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Label</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blocked</td>
+<td>Jira will refuse this move now. The reason is listed.</td>
+</tr>
+<tr>
+<td>To check</td>
+<td>A rule exists that the app cannot verify, for example one added by another app.</td>
+</tr>
+<tr>
+<td>Will be asked</td>
+<td>Jira will ask you for this field during the move.</td>
+</tr>
+<tr>
+<td>Open now</td>
+<td>You can make this move.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The panel updates when the work item changes. You can also select <strong>Check again</strong>.</p>
+<h2>For admins</h2>
+<ul>
+<li><strong>Setup:</strong> none. The app reads the workflow already used by the work item.</li>
+<li><strong>Your own error messages</strong> on required fields are shown with the reason.</li>
+<li><strong>What people can learn:</strong> names of roles, fields and statuses used by the rules of their work item's workflow. Group names are shown only to Jira admins.</li>
+<li><strong>Permissions:</strong> <code>read:jira-work</code>, <code>read:jira-user</code>, <code>read:workflow:jira</code>. The app cannot change anything.</li>
+</ul>
+<h2>Limits</h2>
+<ul>
+<li>Rules added by other apps are reported, not explained.</li>
+<li>Attached forms in Jira Service Management are mentioned but not checked.</li>
+<li>Some regular expressions cannot be tested safely. They appear as "To check".</li>
+</ul>
+<h2>Support</h2>
+<p>support@elinelabs.com</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<span>© 2026 Eline Labs · Clamart, France</span>
+<span><a href="docs.html">Transition Explainer guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="../support.html">Support</a></span>
+</div></footer>
+</body>
+</html>
